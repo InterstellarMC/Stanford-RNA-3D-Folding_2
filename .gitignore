@@ -1,0 +1,15 @@
+# Data and Models (Too large for GitHub)
+data/
+models/*.pt
+models/*.h5
+*.cif
+*.pdb
+
+# Kaggle Output
+submission.csv
+*.parquet
+*.log
+
+# Python
+__pycache__/
+venv/
