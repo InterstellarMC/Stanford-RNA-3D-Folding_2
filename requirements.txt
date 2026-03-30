@@ -1,0 +1,17 @@
+# --- Molecular Modeling & Bio-Informatics ---
+biopython==1.86
+biotite==1.6.0
+rdkit==2025.9.5
+usalign-py
+
+# --- Deep Learning & GPU ---
+torch
+torchvision
+torchaudio
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# --- Data Science ---
+numpy==2.0.2
+pandas
+tqdm
+scipy
